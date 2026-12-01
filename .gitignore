@@ -1,0 +1,16 @@
+# Runtime state & logs
+tray.log
+last_percent.txt
+
+# Build artifacts
+*.exe
+*.pdb
+bin/
+dist/
+obj/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vs/
+*.user
